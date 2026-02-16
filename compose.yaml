@@ -1,0 +1,6 @@
+services:
+  m05:
+    image: m05
+    build:
+      context: .
+      dockerfile: ./Dockerfile
